@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shoreline Construction, LLC</title>
+<meta name="description" content="Shoreline Construction, LLC. John Buckner has built and renovated fine homes on the North Shore for more than 40 years. Call 508-523-4798 or email shorelinejb1@gmail.com.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#welcome" aria-label="Shoreline Construction">
+      <svg viewBox="0 0 1000 205" aria-hidden="true">
+        <text class="l1" x="40" y="92" textLength="920" lengthAdjust="spacing">SHORELINE</text>
+        <rect x="30" y="116" width="940" height="4"></rect>
+        <text class="l2" x="40" y="186" textLength="920" lengthAdjust="spacing">CONSTRUCTION</text>
+      </svg>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#contact">Contact</a>
+      <a class="tel" href="tel:+15085234798">508-523-4798</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="welcome">
+    <img class="hero-photo" src="img/gambrel-house-finished.jpg" alt="A gambrel-roofed home in cedar shingles with white trim, copper roofing and a stone-post front porch, under a clear blue sky" width="2016" height="1512">
+    <div class="wrap intro">
+      <h1>Welcome</h1>
+      <div class="intro-text">
+        <p>John Buckner, owner of Shoreline Construction, LLC, has been collaborating with clients on their fine home designs and renovations on the North Shore for over 40 years.</p>
+        <p>Specializing in making every detail right and simplifying the builder-client relationship.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="band">
+    <div class="wrap pad about">
+      <img src="img/living-room.jpg" alt="A living room with a coffered ceiling, a tiled fireplace and built-in oak bookcases" loading="lazy" width="2016" height="1512">
+      <div class="about-text">
+        <h2>About</h2>
+        <p class="statement">When you work with Shoreline Construction, LLC you get what you want.</p>
+        <p>From minor renovations to ground-up construction, Shoreline Construction, LLC does it right. John has been building and renovating homes in Gloucester, Rockport and across the North Shore for more than 40 years.</p>
+        <div class="guarantee">
+          <h3>What We Guarantee</h3>
+          <p>All our workmanship and materials are fully guaranteed.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio">
+    <div class="wrap pad">
+      <div class="head">
+        <h2>Portfolio</h2>
+        <p>Some of our past projects in Gloucester and Rockport.</p>
+      </div>
+      <div class="kinds" role="group" aria-label="Choose a kind of work">
+        <button type="button" class="kind" data-kind="all" aria-pressed="true"><img src="img/thumb/pergola-deck.jpg" alt="" width="900" height="675"><span><b>All work</b><i></i></span></button>
+        <button type="button" class="kind" data-kind="exteriors" aria-pressed="false"><img src="img/thumb/gambrel-house.jpg" alt="" width="900" height="675"><span><b>Homes and exteriors</b><i></i></span></button>
+        <button type="button" class="kind" data-kind="kitchens" aria-pressed="false"><img src="img/thumb/oak-kitchen-island.jpg" alt="" width="900" height="675"><span><b>Kitchens</b><i></i></span></button>
+        <button type="button" class="kind" data-kind="living" aria-pressed="false"><img src="img/thumb/patio-doors.jpg" alt="" width="900" height="675"><span><b>Living spaces</b><i></i></span></button>
+      </div>
+      <p class="hint">Choose a kind of work, then click any photo to see it full size and zoom in.</p>
+      <div class="grid" id="grid"></div>
+      <div class="sub">
+        <h3>A closer look</h3>
+        <p>Tap the marks on each photo to see the details, and use the small photos to change the view.</p>
+      </div>
+      <div class="features" id="features"></div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap pad pair">
+      <div class="col" id="testimonials">
+        <h2>Testimonials</h2>
+        <p>Most of our work comes by word of mouth. For a list of references, please call John Buckner.</p>
+      </div>
+      <div class="col" id="contact">
+        <h2>Contact</h2>
+        <p>Please contact John Buckner and Shoreline Construction, LLC directly.</p>
+        <a class="phone" href="tel:+15085234798">508-523-4798</a>
+        <a class="email" href="mailto:shorelinejb1@gmail.com">shorelinejb1@gmail.com</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Copyright © Shoreline Construction, LLC <span id="yr">2026</span> · Gloucester, Massachusetts</span>
+    <span>Draft for John Buckner's review, prepared by Stauffer Solutions</span>
+  </div>
+</footer>
+
+<dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+  <div class="lb">
+    <div class="lb-top"><span><span id="lb-count"></span> · Click the photo to zoom</span><button type="button" id="lb-close">Close</button></div>
+    <div class="lb-stage">
+      <button type="button" class="lb-nav" id="lb-prev" aria-label="Previous photo">&#8249;</button>
+      <div class="lb-imgbox"><img id="lb-img" alt=""></div>
+      <button type="button" class="lb-nav" id="lb-next" aria-label="Next photo">&#8250;</button>
+    </div>
+    <p class="lb-cap" id="lb-cap"></p>
+  </div>
+</dialog>
+
+<script src="site.js"></script>
+</body>
+</html>
